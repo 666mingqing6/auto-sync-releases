@@ -1,26 +1,26 @@
 {
-  "tag_name": "oss-177",
-  "published_at": "2026-11-18T20:40:00Z",
-  "sync_time": "2026-11-19T06:21:38.695502",
+  "tag_name": "oss-179",
+  "published_at": "2026-12-11T12:19:10Z",
+  "sync_time": "2026-12-11T13:59:55.160933",
   "assets": [
     {
-      "name": "HMA-OSS-ZYGISK-oss-177-debug.zip",
-      "size": 10425736,
-      "download_url": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-debug.zip"
+      "name": "HMA-OSS-ZYGISK-oss-179-debug.zip",
+      "size": 10571154,
+      "download_url": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-debug.zip"
     },
     {
-      "name": "HMA-OSS-ZYGISK-oss-177-release.zip",
-      "size": 2597526,
-      "download_url": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip"
+      "name": "HMA-OSS-ZYGISK-oss-179-release.zip",
+      "size": 2631968,
+      "download_url": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-release.zip"
     },
     {
       "name": "translators.json",
-      "size": 13472,
-      "download_url": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/translators.json"
+      "size": 13598,
+      "download_url": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/translators.json"
     }
   ],
   "downloaded_files": [
-    "HMA-OSS-ZYGISK-oss-177-debug.zip",
-    "HMA-OSS-ZYGISK-oss-177-release.zip"
+    "HMA-OSS-ZYGISK-oss-179-debug.zip",
+    "HMA-OSS-ZYGISK-oss-179-release.zip"
   ]
 }
