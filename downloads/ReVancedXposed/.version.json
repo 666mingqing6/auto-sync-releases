@@ -1,15 +1,15 @@
 {
-  "tag_name": "2.0.115",
-  "published_at": "2026-12-07T05:04:12Z",
-  "sync_time": "2026-12-07T06:45:00.660028",
+  "tag_name": "2.0.116",
+  "published_at": "2026-12-17T05:21:47Z",
+  "sync_time": "2026-12-18T04:19:54.208227",
   "assets": [
     {
-      "name": "NexAlloy-2.0.115.apk",
-      "size": 15883488,
-      "download_url": "https://github.com/NexAlloy/NexAlloy/releases/download/2.0.115/NexAlloy-2.0.115.apk"
+      "name": "NexAlloy-2.0.116.apk",
+      "size": 18618883,
+      "download_url": "https://github.com/NexAlloy/NexAlloy/releases/download/2.0.116/NexAlloy-2.0.116.apk"
     }
   ],
   "downloaded_files": [
-    "NexAlloy-2.0.115.apk"
+    "NexAlloy-2.0.116.apk"
   ]
 }
