@@ -1,21 +1,21 @@
 {
-  "tag_name": "v689",
-  "published_at": "2026-12-28T12:50:18Z",
-  "sync_time": "2026-12-29T06:14:56.105733",
+  "tag_name": "v690",
+  "published_at": "2026-12-31T16:30:46Z",
+  "sync_time": "2027-01-01T05:45:17.161817",
   "assets": [
     {
-      "name": "WebUI-X-v689-release-official.apk",
-      "size": 13025263,
-      "download_url": "https://github.com/MMRLApp/WebUI-X-Portable/releases/download/v689/WebUI-X-v689-release-official.apk"
+      "name": "WebUI-X-v690-release-official.apk",
+      "size": 13025191,
+      "download_url": "https://github.com/MMRLApp/WebUI-X-Portable/releases/download/v690/WebUI-X-v690-release-official.apk"
     },
     {
-      "name": "WebUI-X-v689-release-spoofed.apk",
-      "size": 13025375,
-      "download_url": "https://github.com/MMRLApp/WebUI-X-Portable/releases/download/v689/WebUI-X-v689-release-spoofed.apk"
+      "name": "WebUI-X-v690-release-spoofed.apk",
+      "size": 13025311,
+      "download_url": "https://github.com/MMRLApp/WebUI-X-Portable/releases/download/v690/WebUI-X-v690-release-spoofed.apk"
     }
   ],
   "downloaded_files": [
-    "WebUI-X-v689-release-official.apk",
-    "WebUI-X-v689-release-spoofed.apk"
+    "WebUI-X-v690-release-official.apk",
+    "WebUI-X-v690-release-spoofed.apk"
   ]
 }
